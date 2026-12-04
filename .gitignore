@@ -1,0 +1,5 @@
+.venv
+screenshots
+Testscripts/htmlcov
+Testscripts/reports
+Testscripts/screenshots
